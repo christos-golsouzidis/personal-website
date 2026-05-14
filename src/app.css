@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+/* apply global styles */
+
+:root {
+  --primary-bg: #f4f8fc;
+  --primary-clickable: rgb(160, 80, 0);
+  --primary-clickable-hover: rgb(120, 60, 0);
+  --primary-text: rgb(0, 0, 80);
+  background-color: var(--primary-bg);
+  font-family: "Open Sans" sans-serif;
+  font-size: large;
+}
+
+/* Styles for tablets */
+@media (min-width: 40rem) {
+    :root {
+      line-height: 1.5rem;
+    }
+}
+
+/* Styles for desktops */
+@media (min-width: 80rem) {
+    :root {
+      line-height: 1.8rem;
+    }
+}
+
+
+
+
+
+.c-plain {
+  text-align: center;
+}
+
+.l-plain {
+  margin: 2em;
+  text-align: left;
+}
+
+.title-plain {
+  color: var(--primary-text);
+}
+
+.clickable {
+  color: var(--primary-clickable);
+  border-color: var(--primary-clickable);
+}
+
+.clickable-button {
+  border: 0.2rem;
+  border-radius: 1.2rem;
+  padding: 0.2rem;
+  color: var(--primary-clickable);
+  background-color: rgb(255, 255, 255);
+  border-color: var(--primary-clickable);
+}
+
+.clickable-button:hover {
+  color: var(--primary-clickable-hover);
+  border-color: var(--primary-clickable-hover);
+}
+
+.very-clickable {
+  background-color: var(--primary-clickable);
+  color: rgb(255, 255, 255);
+  border-color: rgb(255, 255, 255);
+}
+
+.clickable:hover {
+  color: var(--primary-clickable-hover);
+  border-color: var(--primary-clickable-hover);
+}
+
+.very-clickable:hover {
+  background-color: var(--primary-clickable-hover);
+}
+

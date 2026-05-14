@@ -1,0 +1,35 @@
+
+# Test
+
+## basic markdown features
+
+### anything you want
+
+this is a ***paragraph***  
+
+this is *another* **paragraph**
+
+this is a code block:
+
+`javascript`
+```javascript
+let num = 5;
+console.log(num);
+```
+
+this is a list:
+- item 1
+- item 2
+- item 3
+
+this is a [link](https://example.com)
+
+This is a table:  
+
+| Header 1 | Header 2 |
+|----------|----------|
+| Cell 1   | Cell 2   |
+| Cell 3   | Cell 4   |
+
+
+

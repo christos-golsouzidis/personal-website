@@ -1,0 +1,6 @@
+<script>
+  // @ts-nocheck
+  import ComingSoon from "@/components/ComingSoon.svelte";
+</script>
+
+<ComingSoon />
